@@ -1,4 +1,5 @@
-Dinâmica feita com a turma da Escola Técnica Dom Bosco
+Dinâmica feita com os alunos da Escola Técnica Obra Social Dom Bosco
+Curso de Web Designer - Palestra sobre precificação de produtos
 
 Obra Social Dom Bosco:
 https://salesianossp.org.br/ositaquera/
