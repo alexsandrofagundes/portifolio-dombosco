@@ -14,6 +14,8 @@ Fluxos:
 - Vercel - Posicionamento do Projeto
 - QrCode - Geração do link publicado, exposto via QRCode, com experiências reais via celular
 
+# ▦ Projeto do QRCode
+https://github.com/alexsandrofagundes/qr-code
 
 # 🚀 Seu Talento Tem Valor — Instituto Dom Bosco
 
