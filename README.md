@@ -14,9 +14,6 @@ Fluxos:
 - Vercel - Posicionamento do Projeto
 - QrCode - Geração do link publicado, exposto via QRCode, com experiências reais via celular
 
-# ▦ Projeto do QRCode
-https://github.com/alexsandrofagundes/qr-code
-
 # 🚀 Seu Talento Tem Valor — Instituto Dom Bosco
 
 **Como transformar criatividade e código em serviço, orçamento e renda real.**
@@ -159,6 +156,11 @@ Acesse a apresentação utilizada durante o workshop:
 
 [GitHub — Portfólio Dom Bosco](https://github.com/alexsandrofagundes/portifolio-dombosco)
 
+# ▦ Projeto do QRCode
+https://github.com/alexsandrofagundes/qr-code
+
+## 🚀 Projeto Final
+https://portifolio-dombosco.vercel.app/
 ---
 
 **Uma habilidade pode ser o começo de uma oportunidade. O importante é começar, praticar e mostrar o seu talento!** 🚀
